@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.0")
+            .exact("15.20.1")
         ),
         .package(
             url: "https://github.com/Unity-Technologies/Unity-Ads-Swift-Package.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPUnityAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Unity/releases/download/15.20.0/TPUnityAdapter-15.20.0.xcframework.zip",
-            checksum: "a5c0c5af21ae3e0d2830ec0b8fa4932ca79101f13b5c4a4aca455329f53f7441"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Unity/releases/download/15.20.1/TPUnityAdapter-15.20.1.xcframework.zip",
+            checksum: "92ea7c5de5102bc206e8df15490a9b594047038de221580ff8d7d348eba1273e"
         ),
     ]
 )
